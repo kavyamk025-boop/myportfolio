@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kavya Malatesh Kunabevu | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#4f46e5;
+  --secondary:#14b8a6;
+  --bg:#f5f7ff;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#475569;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:Poppins,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+}
+
+/* NAV */
+header{
+  background:white;
+  padding:10px 6%;
+  box-shadow:0 2px 10px rgba(0,0,0,.05);
+  position:sticky;
+  top:0;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:16px;
+}
+nav a{text-decoration:none;color:var(--text);font-size:14px}
+nav a:hover{color:var(--primary)}
+
+/* SECTIONS */
+section{
+  padding:36px 6%;
+}
+h2{
+  font-size:22px;
+  margin-bottom:12px;
+  color:var(--primary);
+}
+
+/* HERO */
+.hero h1{
+  font-size:30px;
+}
+.hero span{color:var(--primary)}
+.hero p{
+  max-width:600px;
+  margin:8px 0 14px;
+  color:var(--muted);
+}
+.btn{
+  padding:8px 18px;
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  border-radius:20px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+}
+.card{
+  background:var(--card);
+  padding:14px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p,li{font-size:13px;color:var(--muted)}
+ul{padding-left:16px}
+
+/* FOOTER */
+footer{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  text-align:center;
+  padding:16px;
+  font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+  <strong>Kavya M K</strong>
+  <ul>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#languages">Languages</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<section class="hero">
+  <h1>Hi, I’m <span>Kavya Malatesh Kunabevu</span></h1>
+  <p>Final Year CSE student focused on frontend development and AI-based projects.</p>
+  <a class="btn" href="https://github.com/kavyamk025-boop" target="_blank">GitHub</a>
+  <a class="btn" href="https://www.linkedin.com/in/kavya-m-k-691873377?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin</a>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+  <div class="card"><strong>Languages</strong><p>Python, JavaScript</p></div>
+  <div class="card"><strong>Frontend</strong><p>HTML, CSS, JavaScript, React</p></div>
+  <div class="card"><strong>AI / ML</strong><p>Machine Learning libraries</p></div>
+  <div class="card"><strong>Tools</strong><p>Git, GitHub,Mongodb</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Gemini AI Clone</h3>
+<p>AI chat interface inspired by Gemini with clean UI and smooth conversation flow.</p>
+<ul>
+<li>Interactive chat design</li>
+<li>Scalable frontend architecture</li>
+</ul>
+<p><b>Tech:</b> React, JavaScript</p>
+</div>
+
+<div class="card">
+<h3>Personal Portfolio Website</h3>
+<p>To learn Webpage frontend design and Navigation.</p>
+<ul>
+<li>Interactive design</li>
+<li>Scalable frontend architecture</li>
+</ul>
+<p><b>Tech:</b> HTML,CSS,JavaScript</p>
+</div>
+
+<div class="card">
+<h3>Blood Group Detection Using Fingerprint</h3>
+<p>ML-based system predicting blood group using fingerprint pattern analysis.</p>
+<ul>
+<li>Feature extraction & classification</li>
+<li>Healthcare-focused AI project</li>
+</ul>
+<p><b>Tech:</b> Python, ML, OpenCV</p>
+</div>
+
+</div>
+</section>
+
+<section id="languages">
+<h2>Languages</h2>
+<div class="grid">
+  <div class="card"><strong>Kannada</strong><p>Native</p></div>
+  <div class="card"><strong>English</strong><p>Professional</p></div>
+  <div class="card"><strong>Hindi</strong><p>Conversational</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: kavyamk025@gmail.com</p>
+<p>Phone: +91 99865 47276</p>
+
+<p>Location: Karnataka, India</p>
+</section>
+
+<footer>
+© 2026 Kavya Malatesh Kunabevu
+</footer>
+
+</body>
+</html>
